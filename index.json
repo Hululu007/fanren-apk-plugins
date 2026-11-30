@@ -1,0 +1,126 @@
+{
+ "name": "凡人APK站点插件仓库",
+ "plugins": [
+  {
+   "pluginId": "com.fanren.plugin.py.changzhangzy",
+   "name": "🔞厂长资源",
+   "version": "1.0.0",
+   "url": "packages/changzhangzy.exe",
+   "format": "fxp1",
+   "sha256": "b01315209d6ef1a7a86e9aab28b63298fae1a3cbb1dc23cde8cdeab907563b0e",
+   "size": 15782,
+   "stations": 1,
+   "updatedAt": "2026-11-30"
+  },
+  {
+   "pluginId": "com.fanren.plugin.py.chaoliu",
+   "name": "🔞潮流AV",
+   "version": "1.0.0",
+   "url": "packages/chaoliu.exe",
+   "format": "fxp1",
+   "sha256": "4390c155b359930b30f5a39b6371d633977faa6c794e69de2b2cc4c5cd24d7c6",
+   "size": 69030,
+   "stations": 1,
+   "updatedAt": "2026-11-30"
+  },
+  {
+   "pluginId": "com.fanren.plugin.py.ckzy",
+   "name": "🔞CK伦理资源",
+   "version": "1.0.0",
+   "url": "packages/ckzy.exe",
+   "format": "fxp1",
+   "sha256": "19d8dd6506e9fa70401100827f2c5cb685b12ac55fbeb555f1ea842a248709b0",
+   "size": 15745,
+   "stations": 1,
+   "updatedAt": "2026-11-30"
+  },
+  {
+   "pluginId": "com.fanren.plugin.py.heiheizy",
+   "name": "🔞嘿嘿资源",
+   "version": "1.0.0",
+   "url": "packages/heiheizy.exe",
+   "format": "fxp1",
+   "sha256": "087f1320c0206a48e16c076bd459486362b17793eb7de14f5d5de7e81bbc317c",
+   "size": 17284,
+   "stations": 1,
+   "updatedAt": "2026-11-30"
+  },
+  {
+   "pluginId": "com.fanren.plugin.py.hongniuzy",
+   "name": "🔞红牛资源",
+   "version": "1.0.0",
+   "url": "packages/hongniuzy.exe",
+   "format": "fxp1",
+   "sha256": "31aab07bbd6d3602cb1bfc14ae5e17d93ee3b4b2e119d498f37203a33c9f016b",
+   "size": 15771,
+   "stations": 1,
+   "updatedAt": "2026-11-30"
+  },
+  {
+   "pluginId": "com.fanren.plugin.py.ikunzy",
+   "name": "🔞iKun资源",
+   "version": "1.0.0",
+   "url": "packages/ikunzy.exe",
+   "format": "fxp1",
+   "sha256": "60fe7099a442cf143eb761ed988395aa65df45f9cced69e344d06defc0cce658",
+   "size": 16806,
+   "stations": 1,
+   "updatedAt": "2026-11-30"
+  },
+  {
+   "pluginId": "com.fanren.plugin.py.jinguo_jg",
+   "name": "🔞禁果短剧",
+   "version": "1.0.0",
+   "url": "packages/jinguo_jg.exe",
+   "format": "fxp1",
+   "sha256": "d37dceabfff31255648d6fe6f3bddb5c0fb26a05211957c20f0edad0b356fd5b",
+   "size": 13664,
+   "stations": 1,
+   "updatedAt": "2026-11-30"
+  },
+  {
+   "pluginId": "com.fanren.plugin.py.jipinzy",
+   "name": "🔞极品资源",
+   "version": "1.0.0",
+   "url": "packages/jipinzy.exe",
+   "format": "fxp1",
+   "sha256": "50b363f0e4b2c65f0d6332bddf46d569755dde3458889d12eb5710163118521b",
+   "size": 16706,
+   "stations": 1,
+   "updatedAt": "2026-11-30"
+  },
+  {
+   "pluginId": "com.fanren.plugin.py.jjzy",
+   "name": "🔞吉吉资源",
+   "version": "1.0.0",
+   "url": "packages/jjzy.exe",
+   "format": "fxp1",
+   "sha256": "0c5b998bd85ac6ed3523f9ceef7501457df79cc837a335d2c5d27a1db015ed4b",
+   "size": 16448,
+   "stations": 1,
+   "updatedAt": "2026-11-30"
+  },
+  {
+   "pluginId": "com.fanren.plugin.py.taohuazy",
+   "name": "🔞桃花资源",
+   "version": "1.0.0",
+   "url": "packages/taohuazy.exe",
+   "format": "fxp1",
+   "sha256": "fbe69826920103980af8de6b3abea55db81d7cdfe802afd938bff8c1120a81b2",
+   "size": 16037,
+   "stations": 1,
+   "updatedAt": "2026-11-30"
+  },
+  {
+   "pluginId": "com.fanren.plugin.py.xingbazy",
+   "name": "🔞杏吧资源",
+   "version": "1.0.0",
+   "url": "packages/xingbazy.exe",
+   "format": "fxp1",
+   "sha256": "8e9fc3c8448154a54b4451d89840a8db6357908006bbec87daeda0a4f8829956",
+   "size": 16705,
+   "stations": 1,
+   "updatedAt": "2026-11-30"
+  }
+ ]
+}
