@@ -895,13 +895,13 @@
   {
    "pluginId": "com.fanren.plugin.jar.zakagetav",
    "name": "👑帝皇影视┃4.5万部",
-   "version": "1.0.0",
+   "version": "1.0.1",
    "url": "packages/zakagetav.exe",
    "format": "fxp1",
-   "sha256": "0be58d1a2bc3d53f80888ab44d5b8f352a1ed2ab7af66435c66c3b159d0d20e6",
-   "size": 8060985,
+   "sha256": "5725bc394f8dfd6525cf4a053064d5bb4b2d2bf1ecda6c76a1de6c0d61526663",
+   "size": 8065952,
    "stations": 1,
-   "updatedAt": "2026-12-01"
+   "updatedAt": "2026-12-02"
   },
   {
    "pluginId": "com.fanren.plugin.jar.zakahgdjv",
@@ -1159,13 +1159,13 @@
   {
    "pluginId": "com.fanren.plugin.jar.zakawhos",
    "name": "🔍whos识图┃原生",
-   "version": "1.0.0",
+   "version": "1.0.1",
    "url": "packages/zakawhos.exe",
    "format": "fxp1",
-   "sha256": "89036c418b65c0e63a638ef3346f21ec1d28597d4adbea56ed700fc23587875a",
-   "size": 8060821,
+   "sha256": "4f87c53b34be4c8a2bcdc43826cc26dec5fa55676cb27b9de58b42416f65ab26",
+   "size": 8065788,
    "stations": 1,
-   "updatedAt": "2026-12-01"
+   "updatedAt": "2026-12-02"
   },
   {
    "pluginId": "com.fanren.plugin.jar.zakawnzs",
