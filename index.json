@@ -121,6 +121,50 @@
    "size": 16705,
    "stations": 1,
    "updatedAt": "2026-11-30"
+  },
+  {
+   "pluginId": "com.fanren.plugin.py.aidj",
+   "name": "🔞AI短剧AV",
+   "version": "1.0.0",
+   "url": "packages/aidj.exe",
+   "format": "fxp1",
+   "sha256": "8e949a1ed25e5712d633e928e35883fffb6f4f2566d018f13ecc315cbcfe7336",
+   "size": 16593,
+   "stations": 1,
+   "updatedAt": "2026-12-01"
+  },
+  {
+   "pluginId": "com.fanren.plugin.py.ai2026",
+   "name": "🔞2026短剧AI",
+   "version": "1.0.0",
+   "url": "packages/ai2026.exe",
+   "format": "fxp1",
+   "sha256": "5ce774dd8b0d99d1698c19e82722e7665b6e9ed2d31045a61e11cda2f192b1f5",
+   "size": 13663,
+   "stations": 1,
+   "updatedAt": "2026-12-01"
+  },
+  {
+   "pluginId": "com.fanren.plugin.py.eporner",
+   "name": "🔞Eporner",
+   "version": "1.0.0",
+   "url": "packages/eporner.exe",
+   "format": "fxp1",
+   "sha256": "60b59313be5828a73646ccbf3a77e81fbe57b7ef87d241d681b922d271d86b1d",
+   "size": 11301,
+   "stations": 1,
+   "updatedAt": "2026-12-01"
+  },
+  {
+   "pluginId": "com.fanren.plugin.py.soopshort",
+   "name": "🔞SOOP短视频",
+   "version": "1.0.0",
+   "url": "packages/soopshort.exe",
+   "format": "fxp1",
+   "sha256": "dd2c01baa1ebca8ee0b0fca3c0bbc1c25e9a129a63cd700a13005916a3c54767",
+   "size": 11816,
+   "stations": 1,
+   "updatedAt": "2026-12-01"
   }
  ]
 }
