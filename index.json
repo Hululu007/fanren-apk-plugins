@@ -895,11 +895,11 @@
   {
    "pluginId": "com.fanren.plugin.jar.zakagetav",
    "name": "👑帝皇影视┃4.5万部",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "url": "packages/zakagetav.exe",
    "format": "fxp1",
-   "sha256": "5725bc394f8dfd6525cf4a053064d5bb4b2d2bf1ecda6c76a1de6c0d61526663",
-   "size": 8065952,
+   "sha256": "a7e7fb09a13854dd3d62e62cbe929b63650dac3a11d19866c22b44355ee821fe",
+   "size": 8061122,
    "stations": 1,
    "updatedAt": "2026-12-02"
   },
