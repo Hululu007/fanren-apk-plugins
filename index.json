@@ -3015,6 +3015,18 @@
       "stations": 1,
       "updatedAt": "2026-12-02",
       "category": "直播"
+    },
+    {
+      "pluginId": "com.fanren.plugin.module.hiker",
+      "name": "海阔小程序",
+      "version": "1.0.0",
+      "url": "packages/hiker_module.exe",
+      "format": "fxp1",
+      "sha256": "51c8348fb98a937d86c56675eafc91a1324640e6701e46883f61546a1bbc6b6f",
+      "size": 61770,
+      "stations": 0,
+      "updatedAt": "2026-12-02",
+      "category": "模块"
     }
   ]
 }
