@@ -1159,11 +1159,11 @@
   {
    "pluginId": "com.fanren.plugin.jar.zakawhos",
    "name": "🔍whos识图┃原生",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "url": "packages/zakawhos.exe",
    "format": "fxp1",
-   "sha256": "4f87c53b34be4c8a2bcdc43826cc26dec5fa55676cb27b9de58b42416f65ab26",
-   "size": 8065788,
+   "sha256": "6d2d56dc6ec449a994d2f5082cd4060ae6fd0644eb659f7564b0b9da9039ae99",
+   "size": 8060958,
    "stations": 1,
    "updatedAt": "2026-12-02"
   },
