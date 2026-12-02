@@ -1,6 +1,6 @@
 {
  "name": "凡人APK站点插件仓库",
- "updatedAt": "2026-12-02T09:18:11+08:00",
+ "updatedAt": "2026-12-02T11:42:54+08:00",
  "plugins": [
   {
    "pluginId": "com.fanren.plugin.py.changzhangzy",
@@ -2655,6 +2655,18 @@
     "android",
     "win32"
    ]
+  },
+  {
+   "pluginId": "com.fanren.plugin.module.actress",
+   "name": "🔞演员库",
+   "version": "1.0.0",
+   "url": "packages/actress.exe",
+   "format": "fxp1",
+   "sha256": "c2937f41650fd52ddcf0b2f07a7032633dbf07abb230ef262882640ec4c4c8e2",
+   "size": 93721,
+   "stations": 0,
+   "updatedAt": "2026-12-02",
+   "category": "模块"
   }
  ]
 }
