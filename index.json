@@ -3100,6 +3100,18 @@
       "platform": "android-arm64",
       "frbHash": 107169241,
       "updatedAt": "2026-12-03"
+    },
+    {
+      "pluginId": "com.hongmeng.yingshi.core.fqapi",
+      "name": "鸿蒙影视",
+      "coreVersion": "0.1.0",
+      "abi": "arm64-v8a",
+      "fingerprint": 107169241,
+      "url": "cores/fqapi_core-2026.12.19-android-arm64-v8a.so",
+      "sha256": "736ae84e04b6af047b9d03a6c31d87fd4587438ad7db6faa40144f3ed81f6012",
+      "size": 8670752,
+      "shellCompat": ">=2026.12.19",
+      "updatedAt": "2026-12-03"
     }
   ]
 }
