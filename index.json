@@ -1,6 +1,6 @@
 {
   "name": "凡人APK站点插件仓库",
-  "updatedAt": "2026-12-03T20:15:00+08:00",
+  "updatedAt": "2026-12-03T23:04:12+08:00",
   "plugins": [
     {
       "pluginId": "com.fanren.plugin.py.changzhangzy",
@@ -3075,6 +3075,18 @@
         "内核"
       ],
       "changelog": "首发：libmpv 与本体 media_kit_libs_android_video 1.3.8 同源同钉（libmpv-android-video-build v1.1.7），引擎外置第 1 步。"
+    },
+    {
+      "pluginId": "com.fanren.plugin.data.actress_db",
+      "name": "🔞女优库数据库",
+      "version": "20261129slim3",
+      "url": "packages/actress_db.exe",
+      "format": "fxp1",
+      "sha256": "f35e7b1a271ccd800cf566e659fcc3c2b116985522cffb7945ab7f36c5ddd7e2",
+      "size": 79475412,
+      "stations": 0,
+      "updatedAt": "2026-12-03",
+      "category": "数据库"
     }
   ],
   "cores": [
