@@ -3051,6 +3051,30 @@
       "stations": 0,
       "updatedAt": "2026-12-03",
       "category": "数据"
+    },
+    {
+      "id": "fanren-mpv",
+      "name": "MPV 播放内核",
+      "author": "凡人影视",
+      "desc": "凡人影视自有 MPV 播放内核引擎包：只装一颗 libmpv.so（arm64）。装后播放选 MPV 内核时由本包供库，未装时 MPV 入口自动回退 EXO。须与凡人影视本体同签名，异签名包会被本体拒绝使用。",
+      "version": "1.0.0",
+      "type": "apk",
+      "category": "env",
+      "url": "packages/fanren-mpv-1.0.0.apk",
+      "size": 5606920,
+      "md5": "1bd2d2e3229404eecf8c2a4ad1ff0b87",
+      "sha256": "391b87f1ad1ea671c1093481f9fee4cc0e74aef4b7e9dfa273a263999b35553f",
+      "platforms": [
+        "android"
+      ],
+      "abis": [
+        "arm64-v8a"
+      ],
+      "pkg": "com.fanren.engine.mpv",
+      "tags": [
+        "内核"
+      ],
+      "changelog": "首发：libmpv 与本体 media_kit_libs_android_video 1.3.8 同源同钉（libmpv-android-video-build v1.1.7），引擎外置第 1 步。"
     }
   ],
   "cores": [
