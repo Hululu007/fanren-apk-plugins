@@ -1,6 +1,6 @@
 {
   "name": "凡人APK站点插件仓库",
-  "updatedAt": "2026-12-06T03:29:08+08:00",
+  "updatedAt": "2026-12-06T19:00:31+08:00",
   "plugins": [
     {
       "pluginId": "com.fanren.plugin.py.changzhangzy",
@@ -3133,13 +3133,13 @@
       "name": "鸿蒙核心 · 安卓 arm64",
       "platform": "android-arm64",
       "pluginId": "com.hongmeng.core.fqapi",
-      "sha256": "f2289aa4dca66d3ea652613f073c115b160944784acc17815a8c0e95ddc9ca56",
+      "sha256": "49beb8b04466d4b761bd7dce2965f2208f4f52af20a1948b30fbeab899aeb93c",
       "shell": "hongmeng",
-      "shellCompat": ">=2026.12.10",
-      "size": 8457288,
-      "updatedAt": "2026-12-05",
-      "url": "cores/fqapi_core-2026.12.10-android-arm64-v8a.so",
-      "version": "2026.12.10"
+      "shellCompat": ">=2026.12.12",
+      "size": 9752488,
+      "updatedAt": "2026-12-06",
+      "url": "cores/fqapi_core-2026.12.12-android-arm64-v8a.so",
+      "version": "2026.12.12"
     },
     {
       "abi": "arm64-v8a",
