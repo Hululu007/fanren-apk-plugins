@@ -1,7 +1,19 @@
 {
   "name": "凡人APK站点插件仓库",
-  "updatedAt": "2026-12-06T19:00:31+08:00",
+  "updatedAt": "2026-12-08T19:00:00+08:00",
   "plugins": [
+    {
+      "pluginId": "com.fanren.plugin.sitemod.filmsites",
+      "name": "影视站点合集（205 内置站＋638 站库）",
+      "version": "1.0.0",
+      "url": "packages/film-sites-sitemod-1.0.0.zip",
+      "format": "sitemod",
+      "sha256": "05c974dc3d307cbd8a422b857f160ac5e9f31fe30298677b83c219132d6c2f6e",
+      "size": 11387245,
+      "stations": 205,
+      "updatedAt": "2026-12-08",
+      "category": "影视"
+    },
     {
       "pluginId": "com.fanren.plugin.py.changzhangzy",
       "name": "🔞厂长资源",
