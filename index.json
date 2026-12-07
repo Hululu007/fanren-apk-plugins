@@ -4,13 +4,13 @@
   "plugins": [
     {
       "pluginId": "com.fanren.plugin.sitemod.filmsites",
-      "name": "影视站点合集（205 个内置影视站）",
-      "version": "1.0.1",
-      "url": "packages/film-sites-sitemod-1.0.1.zip",
+      "name": "影视站点合集（165 个内置影视站）",
+      "version": "1.0.2",
+      "url": "packages/film-sites-sitemod-1.0.2.zip",
       "format": "sitemod",
-      "sha256": "171a010a3cd9a3ed976e23302e21fe76b62a079d1c3d2955f681ca89dbfdd0d0",
-      "size": 3171,
-      "stations": 205,
+      "sha256": "1711b72b12fa0f077b3c3e2a2455b963b000b1d55bb022530efe17aa3f15c616",
+      "size": 2706,
+      "stations": 165,
       "updatedAt": "2026-12-08",
       "category": "影视"
     },
