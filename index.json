@@ -1,16 +1,16 @@
 {
  "name": "凡人APK站点插件仓库",
- "updatedAt": "2026-12-08T15:20:00+08:00",
+ "updatedAt": "2026-12-08T19:00:00+08:00",
  "plugins": [
   {
    "pluginId": "com.fanren.plugin.sitemod.filmsites",
-   "name": "影视站点合集（161 个内置影视站）",
-   "version": "1.1.0",
-   "url": "packages/film-sites-sitemod-1.1.0.zip",
+   "name": "影视站点合集（164 个内置影视站）",
+   "version": "1.0.34",
+   "url": "packages/film-sites-sitemod-1.0.34.zip",
    "format": "sitemod",
-   "sha256": "205890b0835f86ede611eb54fd3449289d69e00a8cc1791e25a28a0dce8783b5",
-   "size": 2827,
-   "stations": 161,
+   "sha256": "ae1f8e6294cda484ff8ddcb9a6790b8f9da77ac1eb06a49ea2fa6cd7ac5e9e73",
+   "size": 11459290,
+   "stations": 164,
    "updatedAt": "2026-12-08",
    "category": "影视"
   },
