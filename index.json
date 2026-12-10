@@ -1,6 +1,6 @@
 {
  "name": "凡人APK站点插件仓库",
- "updatedAt": "2026-12-09",
+ "updatedAt": "2026-12-10",
  "plugins": [
   {
    "pluginId": "com.fanren.plugin.sitemod.core",
@@ -3111,116 +3111,6 @@
    "stations": 0,
    "updatedAt": "2026-12-03",
    "category": "数据库"
-  },
-  {
-   "pluginId": "com.fanren.plugin.enc.14a1a886",
-   "name": "51",
-   "version": "1.0.0",
-   "category": "enc",
-   "format": "enc",
-   "url": "packages/enc-14a1a886.webox.enc",
-   "sha256": "14a1a8861babcc12d85248743bc145e5e7a66f86b2364e79c9b118f604654b52",
-   "size": 45735,
-   "updatedAt": "2026-12-09"
-  },
-  {
-   "pluginId": "com.fanren.plugin.enc.7acf9c51",
-   "name": "enc",
-   "version": "1.0.0",
-   "category": "enc",
-   "format": "enc",
-   "url": "packages/enc-7acf9c51.webox.enc",
-   "sha256": "7acf9c51b95bb80071267ceb088e9fcd6746a1deb3415ec8636fe254741704c6",
-   "size": 24486,
-   "updatedAt": "2026-12-09"
-  },
-  {
-   "pluginId": "com.fanren.plugin.enc.2867d15f",
-   "name": "enc",
-   "version": "1.0.0",
-   "category": "enc",
-   "format": "enc",
-   "url": "packages/enc-2867d15f.webox.enc",
-   "sha256": "2867d15f195fe76990332fc246376eadeaef70851934a2c99b14533ef26ddc04",
-   "size": 61713,
-   "updatedAt": "2026-12-09"
-  },
-  {
-   "pluginId": "com.fanren.plugin.enc.ace93e4e",
-   "name": "enc",
-   "version": "1.0.0",
-   "category": "enc",
-   "format": "enc",
-   "url": "packages/enc-ace93e4e.webox.enc",
-   "sha256": "ace93e4e5365b6edf1bc79073101458bd42496e828547b1a20d80b2490e0c5c8",
-   "size": 25046,
-   "updatedAt": "2026-12-09"
-  },
-  {
-   "pluginId": "com.fanren.plugin.enc.fecb7c85",
-   "name": "enc",
-   "version": "1.0.0",
-   "category": "enc",
-   "format": "enc",
-   "url": "packages/enc-fecb7c85.webox.enc",
-   "sha256": "fecb7c855472dfb5569834515b76c14950e142c973d3474c8f4c59881e79d42d",
-   "size": 51214,
-   "updatedAt": "2026-12-09"
-  },
-  {
-   "pluginId": "com.fanren.plugin.enc.f226bf05",
-   "name": "enc",
-   "version": "1.0.0",
-   "category": "enc",
-   "format": "enc",
-   "url": "packages/enc-f226bf05.webox.enc",
-   "sha256": "f226bf05a76e031aa5613c7e22ef3e581341eed04f6cb555a3b23c24145788b4",
-   "size": 69950,
-   "updatedAt": "2026-12-09"
-  },
-  {
-   "pluginId": "com.fanren.plugin.enc.3787d28e",
-   "name": "enc",
-   "version": "1.0.0",
-   "category": "enc",
-   "format": "enc",
-   "url": "packages/enc-3787d28e.webox.enc",
-   "sha256": "3787d28e7b409f03d1edc4e6e0f95528267ebe42d9694d08d822e07524a9c416",
-   "size": 55615,
-   "updatedAt": "2026-12-09"
-  },
-  {
-   "pluginId": "com.fanren.plugin.enc.e02f10a7",
-   "name": "enc",
-   "version": "1.0.0",
-   "category": "enc",
-   "format": "enc",
-   "url": "packages/enc-e02f10a7.webox.enc",
-   "sha256": "e02f10a7fba108668e8aa09683d47fde0b27843490361faf6105d1f2bb016e4f",
-   "size": 58422,
-   "updatedAt": "2026-12-09"
-  },
-  {
-   "pluginId": "com.fanren.plugin.enc.2b118316",
-   "name": "enc",
-   "version": "1.0.0",
-   "category": "enc",
-   "format": "enc",
-   "url": "packages/enc-2b118316.webox.enc",
-   "sha256": "2b118316f55ac1949ff2c22e5cc2425997f532d1e49b485c024b89104b1225ba",
-   "size": 67343,
-   "updatedAt": "2026-12-09"
-  },
-  {
-   "pluginId": "com.fanren.plugin.enc.3153d1a2",
-   "name": "enc",
-   "version": "1.0.0",
-   "category": "enc",
-   "format": "enc",
-   "url": "packages/enc-3153d1a2.webox.enc",
-   "sha256": "3153d1a20d4c953c3f91ec679eb99a25c2d3200aa8cd8f924f55c44c0c0d91d7",
-   "size": 39375,
-   "updatedAt": "2026-12-09"
   }
  ],
  "cores": [
