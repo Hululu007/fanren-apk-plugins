@@ -1,6 +1,6 @@
 {
  "name": "凡人APK站点插件仓库",
- "updatedAt": "2026-12-10",
+ "updatedAt": "2026-12-12",
  "plugins": [
   {
    "pluginId": "com.fanren.plugin.sitemod.core",
@@ -497,13 +497,13 @@
   {
    "pluginId": "com.fanren.plugin.py.hsckzy",
    "name": "🔞黄色仓库",
-   "version": "1.0.0",
+   "version": "1.0.1",
    "url": "packages/hsckzy.exe",
    "format": "fxp1",
-   "sha256": "df8ff06585b849d9435108737b10516e3bb3424827e4fafeb2a21d6cc40d6bf0",
-   "size": 16646,
+   "sha256": "0a34750a18d2062a55ee7412aafabc4463dc4265906b5e6633ad584851414868",
+   "size": 17841,
    "stations": 1,
-   "updatedAt": "2026-12-01",
+   "updatedAt": "2026-12-12",
    "category": "影视"
   },
   {
