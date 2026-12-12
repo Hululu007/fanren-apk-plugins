@@ -1,6 +1,7 @@
 {
  "name": "凡人APK站点插件仓库",
  "updatedAt": "2026-12-12",
+ "minShellVersion": 20261296,
  "plugins": [
   {
    "pluginId": "com.fanren.plugin.sitemod.core",
