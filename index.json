@@ -3148,6 +3148,18 @@
    "stations": 1,
    "updatedAt": "2026-12-14",
    "category": "影视"
+  },
+  {
+   "pluginId": "com.fanren.plugin.py.boutiquefire",
+   "name": "🔞好莱污影院",
+   "version": "1.0.0",
+   "url": "packages/boutiquefire.exe",
+   "format": "fxp1",
+   "sha256": "229dd6494888f3447cc5484907ff129a65edf04f79f3be899642483d45e48e09",
+   "size": 14207,
+   "stations": 1,
+   "updatedAt": "2026-12-14",
+   "category": "影视"
   }
  ],
  "cores": [
