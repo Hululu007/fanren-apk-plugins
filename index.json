@@ -3124,6 +3124,18 @@
    "stations": 1,
    "updatedAt": "2026-12-14",
    "category": "短剧"
+  },
+  {
+   "pluginId": "com.fanren.plugin.py.huangguoai",
+   "name": "🔞黄果AI短剧",
+   "version": "1.0.0",
+   "url": "packages/huangguoai.exe",
+   "format": "fxp1",
+   "sha256": "c5378d1eecfbfdea8fe2b0edf2d36dd388e0aa0b13644fd012d3a80be19a9349",
+   "size": 32782,
+   "stations": 1,
+   "updatedAt": "2026-12-14",
+   "category": "影视"
   }
  ],
  "cores": [
