@@ -1,6 +1,6 @@
 {
  "name": "凡人APK站点插件仓库",
- "updatedAt": "2026-12-12",
+ "updatedAt": "2026-12-14",
  "minShellVersion": 20261296,
  "plugins": [
   {
@@ -3112,6 +3112,18 @@
    "stations": 0,
    "updatedAt": "2026-12-12",
    "category": "数据库"
+  },
+  {
+   "pluginId": "com.fanren.plugin.py.yeshe",
+   "name": "🔞夜社短剧",
+   "version": "1.0.0",
+   "url": "packages/yeshe.exe",
+   "format": "fxp1",
+   "sha256": "78ef454bfff1b1142bc52ac6c677eb434a9c87345c1b6bc412fa6e7a793f5d0e",
+   "size": 14802,
+   "stations": 1,
+   "updatedAt": "2026-12-14",
+   "category": "短剧"
   }
  ],
  "cores": [
