@@ -3136,6 +3136,18 @@
    "stations": 1,
    "updatedAt": "2026-12-14",
    "category": "影视"
+  },
+  {
+   "pluginId": "com.fanren.plugin.py.91crdjai",
+   "name": "🔞91成人短剧",
+   "version": "1.0.0",
+   "url": "packages/91crdjai.exe",
+   "format": "fxp1",
+   "sha256": "009eff0ef18830971b41e443abbdb19ac22f37fd044158dd2584025a5be0a69f",
+   "size": 19543,
+   "stations": 1,
+   "updatedAt": "2026-12-14",
+   "category": "影视"
   }
  ],
  "cores": [
