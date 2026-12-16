@@ -1,6 +1,6 @@
 {
  "name": "凡人APK站点插件仓库",
- "updatedAt": "2026-12-15",
+ "updatedAt": "2026-12-16",
  "minShellVersion": 20261296,
  "plugins": [
   {
@@ -4756,6 +4756,18 @@
    "stations": 1,
    "category": "漫画",
    "updatedAt": "2026-12-15"
+  },
+  {
+   "pluginId": "com.fanren.plugin.py.aidj2026",
+   "name": "🔞2026AI短剧",
+   "version": "1.0.0",
+   "url": "packages/aidj2026.exe",
+   "format": "fxp1",
+   "sha256": "c5d7fa451e5b8327fc723de68db2a3be8d46ef7b7e3bffac2c832234a0144492",
+   "size": 10944,
+   "stations": 1,
+   "updatedAt": "2026-12-16",
+   "category": "影视"
   }
  ],
  "cores": [
