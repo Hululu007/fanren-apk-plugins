@@ -28,6 +28,34 @@
       "size": 29557720,
       "baseVersion": "2026.12.137",
       "notes": "137补丁1：小说其他源朗读修复、Hope插件专区分类、软件更新页自动热更新"
+    },
+    {
+      "flavor": "auth",
+      "baseVersionCode": 202612137,
+      "patch": 2,
+      "flutter": "3.50.0",
+      "url": "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612137-2/libapp.so",
+      "mirrors": [
+        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612137-2/libapp.so"
+      ],
+      "sha256": "f5796a2d83a88813b666efb54b02398c11a246ac420404d1b2c8917e2719bb51",
+      "size": 30475224,
+      "baseVersion": "2026.12.137",
+      "notes": "137补丁2：短剧区长按卸载、听书封面、书架飞卢听书修复（叠补丁1全部）"
+    },
+    {
+      "flavor": "test",
+      "baseVersionCode": 202612137,
+      "patch": 2,
+      "flutter": "3.50.0",
+      "url": "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-test-202612137-2/libapp.so",
+      "mirrors": [
+        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-test-202612137-2/libapp.so"
+      ],
+      "sha256": "537f734345a89a0bfcc491785e51dc665cc5c66989379dffe9a7d6e3d470cfe8",
+      "size": 29557720,
+      "baseVersion": "2026.12.137",
+      "notes": "137补丁2：短剧区长按卸载、听书封面、书架飞卢听书修复（叠补丁1全部）"
     }
   ]
 }
