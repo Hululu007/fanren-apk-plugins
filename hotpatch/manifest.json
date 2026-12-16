@@ -56,6 +56,20 @@
       "size": 30606296,
       "baseVersion": "2026.12.138",
       "notes": "138补丁2：热更新自动更新弹窗提示重启（10分钟自动查下载、下载完自动弹窗立即重启/下次打开时生效），含补丁1全部修复"
+    },
+    {
+      "flavor": "auth",
+      "baseVersionCode": 202612139,
+      "patch": 1,
+      "flutter": "3.50.0",
+      "url": "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612139-1/libapp.so",
+      "mirrors": [
+        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612139-1/libapp.so"
+      ],
+      "sha256": "5932b37b40fae50e62a146aaac60afc7b9f7abc51d913a2b789cfceb252478aa",
+      "size": 30802904,
+      "baseVersion": "2026.12.139",
+      "notes": "139补丁1：鉴权版导航切换分组/弧形、音乐顶部返回条摘除、音乐源内置酷我网易云、洛雪音源接入、小说朗读真人/说书风格，合并一个补丁双版同步"
     }
   ]
 }
