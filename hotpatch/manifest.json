@@ -16,20 +16,6 @@
       "notes": "137补丁1：小说其他源朗读修复、Hope插件专区分类、软件更新页自动热更新"
     },
     {
-      "flavor": "test",
-      "baseVersionCode": 202612137,
-      "patch": 1,
-      "flutter": "3.50.0",
-      "url": "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-test-202612137-1/libapp.so",
-      "mirrors": [
-        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-test-202612137-1/libapp.so"
-      ],
-      "sha256": "cd5c5c2346b4417f1de98fa922926ffe9f74d223742a7a2c7cd66531c0963b18",
-      "size": 29557720,
-      "baseVersion": "2026.12.137",
-      "notes": "137补丁1"
-    },
-    {
       "flavor": "auth",
       "baseVersionCode": 202612137,
       "patch": 2,
@@ -42,20 +28,6 @@
       "size": 30475224,
       "baseVersion": "2026.12.137",
       "notes": "137补丁2：短剧区长按卸载、听书封面、书架飞卢听书修复（叠补丁1全部）"
-    },
-    {
-      "flavor": "test",
-      "baseVersionCode": 202612137,
-      "patch": 2,
-      "flutter": "3.50.0",
-      "url": "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-test-202612137-2/libapp.so",
-      "mirrors": [
-        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-test-202612137-2/libapp.so"
-      ],
-      "sha256": "537f734345a89a0bfcc491785e51dc665cc5c66989379dffe9a7d6e3d470cfe8",
-      "size": 29557720,
-      "baseVersion": "2026.12.137",
-      "notes": "137补丁2"
     },
     {
       "flavor": "auth",
@@ -72,20 +44,6 @@
       "notes": "138补丁1：书架影视保存播放线路修复（自动保存当时播放链接、书架打开直接播保存链接不重新搜索，演员库播本地数据库链接）、测试版版本号自动更新修复"
     },
     {
-      "flavor": "test",
-      "baseVersionCode": 202612138,
-      "patch": 1,
-      "flutter": "3.50.0",
-      "url": "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-test-202612138-1/libapp.so",
-      "mirrors": [
-        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-test-202612138-1/libapp.so"
-      ],
-      "sha256": "a02170e6208c3f000ac9a6436836ba346888ade9c7bd3bf408e50b30eb703542",
-      "size": 29623256,
-      "baseVersion": "2026.12.138",
-      "notes": "138补丁1"
-    },
-    {
       "flavor": "auth",
       "baseVersionCode": 202612138,
       "patch": 2,
@@ -98,20 +56,6 @@
       "size": 30606296,
       "baseVersion": "2026.12.138",
       "notes": "138补丁2：热更新自动更新弹窗提示重启（10分钟自动查下载、下载完自动弹窗立即重启/下次打开时生效），含补丁1全部修复"
-    },
-    {
-      "flavor": "test",
-      "baseVersionCode": 202612138,
-      "patch": 2,
-      "flutter": "3.50.0",
-      "url": "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-test-202612138-2/libapp.so",
-      "mirrors": [
-        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-test-202612138-2/libapp.so"
-      ],
-      "sha256": "d7dc73a217f898e48bed4bf90c4ebe6b643d9f36d495697105ff52540154c638",
-      "size": 29623256,
-      "baseVersion": "2026.12.138",
-      "notes": "138补丁2"
     },
     {
       "flavor": "auth",
@@ -128,18 +72,18 @@
       "notes": "139补丁1：鉴权版导航切换分组/弧形、音乐顶部返回条摘除、音乐源内置酷我网易云、洛雪音源接入、小说朗读真人/说书风格，合并一个补丁双版同步"
     },
     {
-      "flavor": "test",
+      "flavor": "auth",
       "baseVersionCode": 202612139,
-      "patch": 1,
+      "patch": 2,
       "flutter": "3.50.0",
-      "url": "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-test-202612139-1/libapp.so",
+      "url": "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612139-2/libapp.so",
       "mirrors": [
-        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-test-202612139-1/libapp.so"
+        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612139-2/libapp.so"
       ],
-      "sha256": "ee006c2a14b73a85a8be23a8ff8c8233d91f9b0164a52acd536341312bdb3f3a",
-      "size": 29819864,
+      "sha256": "0c8760e2572f38c90aa302d86b09e7395c997b061a46460ffe2d077fb3b3eb7b",
+      "size": 30802904,
       "baseVersion": "2026.12.139",
-      "notes": "139补丁1：鉴权版导航切换分组/弧形、音乐顶部返回条摘除、音乐源内置酷我网易云、洛雪音源接入、小说朗读真人/说书风格，合并一个补丁双版同步"
+      "notes": "139补丁2：测试版转私有走鉴权版热更新、小说朗读文字页跟随、音乐播放出错修复、女优库国产女优入口，合并一个补丁"
     }
   ]
 }
