@@ -14,20 +14,6 @@
       "publishedAt": "2026-12-16T03:29:21Z",
       "apkUrl": "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/app-update-auth-202612139/hmfq-v2026.12.139-arm64.apk",
       "htmlUrl": "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/tag/app-update-auth-202612139"
-    },
-    {
-      "flavor": "test",
-      "version": "2026.12.139",
-      "versionCode": 202612139,
-      "tag": "v2026.12.139",
-      "name": "鸿蒙影视 2026.12.139",
-      "notes": "139:热更新自动弹窗重启/插件市场自动安装/网盘刮削修复/51站域名超时/MissAV兼容/测试版导航核心/py分享自动打开置顶/内置站点热更新/音乐竖屏点歌台(多媒体)",
-      "apkName": "hmys-test-v2026.12.139-arm64.apk",
-      "apkSize": 89687231,
-      "apkSha256": "29473bc8d7beb49049dfbc5c36737572a8fc8ec130993db42845798bff1509a1",
-      "publishedAt": "2026-12-16T03:30:49Z",
-      "apkUrl": "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/app-update-test-202612139/hmys-test-v2026.12.139-arm64.apk",
-      "htmlUrl": "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/tag/app-update-test-202612139"
     }
   ]
 }
