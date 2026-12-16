@@ -84,6 +84,34 @@
       "size": 29623256,
       "baseVersion": "2026.12.138",
       "notes": "138补丁1：书架影视保存播放线路修复（自动保存当时播放链接、书架打开直接播保存链接不重新搜索，演员库播本地数据库链接）、测试版版本号自动更新修复"
+    },
+    {
+      "flavor": "auth",
+      "baseVersionCode": 202612138,
+      "patch": 2,
+      "flutter": "3.50.0",
+      "url": "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612138-2/libapp.so",
+      "mirrors": [
+        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-auth-202612138-2/libapp.so"
+      ],
+      "sha256": "60e59cab8c67f3b593c8c8799c1f21ff34238deb1214e9c87fff3dee23af7434",
+      "size": 30606296,
+      "baseVersion": "2026.12.138",
+      "notes": "138补丁2：热更新自动更新弹窗提示重启（10分钟自动查下载、下载完自动弹窗立即重启/下次打开时生效），含补丁1全部修复"
+    },
+    {
+      "flavor": "test",
+      "baseVersionCode": 202612138,
+      "patch": 2,
+      "flutter": "3.50.0",
+      "url": "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-test-202612138-2/libapp.so",
+      "mirrors": [
+        "https://gh-proxy.com/https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/hotpatch-test-202612138-2/libapp.so"
+      ],
+      "sha256": "d7dc73a217f898e48bed4bf90c4ebe6b643d9f36d495697105ff52540154c638",
+      "size": 29623256,
+      "baseVersion": "2026.12.138",
+      "notes": "138补丁2：热更新自动更新弹窗提示重启（10分钟自动查下载、下载完自动弹窗立即重启/下次打开时生效），含补丁1全部修复"
     }
   ]
 }
