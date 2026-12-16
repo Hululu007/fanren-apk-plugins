@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "updates": [
+    {
+      "version": 202612160332,
+      "stationCount": 614,
+      "notes": "内置站点热更新首发:614站含51站域名迁移/超时修复与MissAV多域名",
+      "publishedAt": "2026-12-16T03:32:13Z",
+      "minShellVersionCode": 0,
+      "maxShellVersionCode": 202612139,
+      "sql": {
+        "url": "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/builtin-sites-202612160332/site_library.sql.gz",
+        "sha256": "fa12ebd3498a35879069167b2c61e251892f74eb0b4ad36e1ab3265e61297416",
+        "size": 11417813
+      },
+      "roster": {
+        "url": "https://github.com/hoyittvggfh45/fanren-apk-plugins/releases/download/builtin-sites-202612160332/roster.json",
+        "sha256": "8171900d785723539a6ea7869400581aa482a170bb088e8a0fa97a2822855fdf",
+        "size": 105238
+      }
+    }
+  ]
+}
